@@ -48,5 +48,5 @@ http://localhost/Academic-Advising-System
 
 ## Author
 
-Haya Aziz
+Haya Aziz Alhindi
 Computer Systems Engineering Student
